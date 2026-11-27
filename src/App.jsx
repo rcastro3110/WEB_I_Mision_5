@@ -2,6 +2,7 @@ import Navbar from './components/Navbar.jsx'
 import Portada from './components/Portada.jsx'
 import ComoFunciona from './components/ComoFunciona.jsx'
 import Planetas from './components/Planetas.jsx'
+import Precios from './components/Precios.jsx'
 
 export default function App() {
   return (
@@ -11,6 +12,7 @@ export default function App() {
         <Portada />
         <ComoFunciona />
         <Planetas />
+        <Precios />
       </main>
     </div>
   )

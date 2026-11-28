@@ -18,8 +18,8 @@ export default function Portada() {
       </div>
 
       <div className="flex items-center justify-center gap-6">
-        <div className="size-16 rounded-full border border-tierra bg-brasa"></div>
-        <div className="size-28 rounded-full border border-tierra bg-tierra"></div>
+        <div className="size-16 rounded-full border border-tierra dark:border-ceniza bg-brasa"></div>
+        <div className="size-28 rounded-full border border-tierra dark:border-ceniza bg-tierra"></div>
         <div className="size-20 rounded-full border-4 border-brasa"></div>
       </div>
     </section>

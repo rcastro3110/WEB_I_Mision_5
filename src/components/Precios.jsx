@@ -31,7 +31,7 @@ export default function Precios() {
             className={`rounded-xl p-6 dark:bg-noche-claro ${
               plan.destacado
                 ? 'border-2 border-brasa-oscuro dark:border-brasa'
-                : 'border border-tierra'
+                : 'border border-tierra dark:border-ceniza'
             }`}
           >
             <h3 className="font-display text-xl font-bold">{plan.nombre}</h3>

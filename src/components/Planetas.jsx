@@ -26,7 +26,7 @@ const PLANETAS = [
   },
   {
     nombre: 'Dark Bramble',
-    circulo: 'border-2 border-tierra bg-noche',
+    circulo: 'border-2 border-tierra dark:border-ceniza bg-noche',
     texto: 'Aquí no llega la luz. Lleva linterna.',
   },
 ]
@@ -40,7 +40,7 @@ export default function Planetas() {
         {PLANETAS.map((planeta) => (
           <article
             key={planeta.nombre}
-            className="rounded-xl border border-tierra p-6 dark:bg-noche-claro"
+            className="rounded-xl border border-tierra dark:border-ceniza p-6 dark:bg-noche-claro"
           >
             <div className={`size-20 rounded-full ${planeta.circulo}`}></div>
             <h3 className="mt-4 font-display text-xl font-bold">{planeta.nombre}</h3>

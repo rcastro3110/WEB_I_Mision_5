@@ -13,7 +13,7 @@ export default function ComoFunciona() {
         {PASOS.map((paso, i) => (
           <article
             key={paso.titulo}
-            className="rounded-xl border border-tierra p-6 dark:bg-noche-claro"
+            className="rounded-xl border border-tierra dark:border-ceniza p-6 dark:bg-noche-claro"
           >
             <div className="flex size-10 items-center justify-center rounded-full bg-brasa-oscuro font-bold text-crema">
               {i + 1}

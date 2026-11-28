@@ -10,7 +10,7 @@ export default function LlamadaFinal() {
       </p>
       <a
         href="#precios"
-        className="mt-8 inline-block rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-brasa"
+        className="mt-8 inline-block rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema"
       >
         Empezar a explorar
       </a>

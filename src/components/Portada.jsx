@@ -11,15 +11,15 @@ export default function Portada() {
         </p>
         <a
           href="#como-funciona"
-          className="mt-8 inline-block rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-brasa"
+          className="mt-8 inline-block rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema"
         >
           Empezar a explorar
         </a>
       </div>
 
       <div className="flex items-center justify-center gap-6">
-        <div className="size-16 rounded-full border border-tierra dark:border-ceniza bg-brasa"></div>
-        <div className="size-28 rounded-full border border-tierra dark:border-ceniza bg-tierra"></div>
+        <div className="size-16 rounded-full border border-tierra dark:border-ceniza bg-verde"></div>
+        <div className="size-28 rounded-full border border-tierra dark:border-ceniza bg-agua"></div>
         <div className="size-20 rounded-full border-4 border-brasa"></div>
       </div>
     </section>

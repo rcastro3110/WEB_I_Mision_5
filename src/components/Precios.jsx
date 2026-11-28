@@ -28,11 +28,7 @@ export default function Precios() {
         {PLANES.map((plan) => (
           <article
             key={plan.nombre}
-            className={`rounded-xl p-6 dark:bg-noche-claro ${
-              plan.destacado
-                ? 'border-2 border-brasa-oscuro dark:border-brasa'
-                : 'border border-tierra dark:border-ceniza'
-            }`}
+            className="rounded-xl border border-tierra p-6 dark:border-ceniza dark:bg-noche-claro"
           >
             <h3 className="font-display text-xl font-bold">{plan.nombre}</h3>
             <p className="mt-2 text-3xl font-bold">{plan.precio}</p>
@@ -43,7 +39,7 @@ export default function Precios() {
               ))}
             </ul>
 
-            <button className="mt-6 cursor-pointer rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-brasa">
+            <button className="mt-6 cursor-pointer rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema">
               Elegir {plan.nombre}
             </button>
           </article>

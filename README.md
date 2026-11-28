@@ -1,16 +1,51 @@
-# React + Vite
+# Bucle
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page de un producto inventado, **Outer Wilds**: una juego para explorar un sistema solar en miniatura. Tienes 22 minutos por vuelta para descubrir pistas, y al acabar el tiempo todo se reinicia pero tu mapa se conserva. Es un producto ficticio; la página solo lo presenta.
 
-Currently, two official plugins are available:
+Trabajo de la misión M5 «Pixel Perfect» (Desarrollo Web I, U-tad). Inspirada en un juego de exploración espacial.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías
 
-## React Compiler
+- React + Vite
+- Tailwind CSS v4 (configuración CSS-first: `@import "tailwindcss"` y `@theme`, sin `tailwind.config.js`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## Qué tiene la página
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Barra de navegación con botón de modo claro/oscuro, portada, «Cómo funciona», «Planetas», precios, llamada final y pie de página.
+
+## Estructura
+
+- `src/index.css`: Tailwind, variante `dark` por clase y tokens de diseño en `@theme`.
+- `src/App.jsx`: monta las secciones.
+- `src/components/`: `Navbar`, `Portada`, `ComoFunciona`, `Planetas`, `Precios`, `LlamadaFinal` y `PiePagina`.
+
+## Decisiones de diseño
+
+- **Tokens en `@theme`:** colores propios con nombre (`noche`, `noche-claro`, `brasa`, `brasa-oscuro`, `crema`, `tierra`, `verde`, `agua`, `ceniza`) y la fuente `font-display`. Todos los colores de la página salen de ahí.
+- **Mobile-first:** las clases sin prefijo son para móvil y se añaden `sm:`, `md:` y `lg:` para pantallas mayores.
+- **Grid y flex:** grid para las rejillas de tarjetas y la portada en dos columnas, flex para la barra, el pie y el centrado de elementos.
+- **Modo oscuro:** variante `dark:` activada con una clase en `<html>` (`@custom-variant`), con un botón que la alterna. Cada color de fondo y de texto tiene su par `dark:`.
+- **Accesibilidad:** contraste revisado con la fórmula WCAG en los dos temas, bordes más claros en oscuro, anillo de foco visible con `focus-visible`, `aria-label` en el botón de tema y `lang="es"`.
+- **Los datos de las listas** (pasos, planetas y planes) están en arrays y se pintan con `.map()`.
+
+
+## Uso de IA
+
+**Herramienta:** Claude (chat de claude.ai), usado paso a paso durante toda la misión.
+
+**Qué le delegué:**
+- Proponerme ideas de producto para la landing y la estructura de secciones.
+- Escribir el código de cada componente y de los tokens de `@theme`, uno a uno.
+- Calcular los ratios de contraste de la paleta y proponer los cambios de accesibilidad.
+
+**Prompts clave:**
+1. «¿Por qué se hace un map?», para entender por qué usaba `.map()` y no tarjetas repetidas.
+2. «¿Y cómo sé cuándo va a cambiar si es 1280, 768 o 360?», para entender los breakpoints.
+
+
+**Cómo lo verifiqué:**
+- Ejecuté la página con `npm run dev` después de cada paso y comprobé el resultado en el navegador.
+- Probé el cambio entre modo claro y oscuro y recorrí la página con Tab.
+- Cuando algo falló, leí el error de la terminal y lo arreglé.
+

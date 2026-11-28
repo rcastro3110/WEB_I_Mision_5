@@ -17,7 +17,7 @@ export default function Navbar() {
         <button
           onClick={cambiarTema}
           aria-label="Cambiar entre modo claro y oscuro"
-          className="size-11 cursor-pointer rounded-full border border-tierra dark:border-ceniza text-xl focus-visible:ring-2 focus-visible:ring-brasa"
+          className="size-11 cursor-pointer rounded-full border border-tierra dark:border-ceniza text-xl focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema"
         >
           ◐
         </button>

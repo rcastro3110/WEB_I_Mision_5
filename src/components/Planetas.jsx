@@ -20,7 +20,7 @@ const PLANETAS = [
     texto: 'Un anillo sin nada dentro. Nadie sabe qué falta.',
   },
   {
-    nombre: 'Giant´s Depp',
+    nombre: 'Giant´s Deep',
     circulo: 'bg-agua',
     texto: 'Un mar entero que vigila su propia órbita.',
   },

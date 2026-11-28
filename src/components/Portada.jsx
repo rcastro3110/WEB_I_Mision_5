@@ -14,7 +14,7 @@ const ORBITAS = [
 
 export default function Portada() {
   return (
-    <section className="grid items-center gap-10 px-6 py-12 lg:grid-cols-2 lg:px-12 lg:py-24">
+    <section className="grid items-center gap-10 overflow-hidden px-6 py-12 lg:grid-cols-2 lg:px-12 lg:py-24">
       <div className="motion-safe:animate-aparecer">
         <h1 className="font-display text-4xl font-bold md:text-5xl lg:text-6xl">
           Tienes 22 minutos
@@ -31,7 +31,7 @@ export default function Portada() {
         </a>
       </div>
 
-      <div className="relative mx-auto flex size-72 items-center justify-center motion-safe:animate-aparecer">
+      <div className="relative mx-auto mt-8 flex size-72 items-center justify-center motion-safe:animate-aparecer">
         <div className="size-10 rounded-full bg-brasa-oscuro"></div>
 
         <div className="absolute flex size-22 items-start justify-center rounded-full border border-tierra motion-safe:animate-orbita-media dark:border-ceniza">

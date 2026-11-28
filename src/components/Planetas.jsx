@@ -16,7 +16,8 @@ const PLANETAS = [
   },
   {
     nombre: 'Brittle Hollow',
-    circulo: 'border-4 border-brasa',
+    circulo: 'flex items-center justify-center border-4 border-brasa',
+    punto: true,
     texto: 'Un anillo sin nada dentro. Nadie sabe qué falta.',
   },
   {
@@ -42,7 +43,9 @@ export default function Planetas() {
             key={planeta.nombre}
             className="rounded-xl border border-tierra dark:border-ceniza p-6 dark:bg-noche-claro"
           >
-            <div className={`size-20 rounded-full ${planeta.circulo}`}></div>
+            <div className={`size-20 rounded-full ${planeta.circulo}`}>
+              {planeta.punto && <div className="size-4 rounded-full bg-noche dark:bg-crema"></div>}
+            </div>
             <h3 className="mt-4 font-display text-xl font-bold">{planeta.nombre}</h3>
             <p className="mt-2">{planeta.texto}</p>
           </article>

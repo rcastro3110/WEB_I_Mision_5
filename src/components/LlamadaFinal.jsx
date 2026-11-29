@@ -1,5 +1,3 @@
-import Boton from './Boton.jsx'
-
 export default function LlamadaFinal() {
   return (
     <section className="px-6 py-12 text-center lg:px-12 lg:py-24">
@@ -10,9 +8,12 @@ export default function LlamadaFinal() {
         Elige un planeta, mira el reloj y vuelve cuando quieras. Tu mapa te
         espera.
       </p>
-      <Boton href="#precios" className="mt-8">
+      <a
+        href="#precios"
+        className="mt-8 inline-block rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema"
+      >
         Empezar a explorar
-      </Boton>
+      </a>
     </section>
   )
 }

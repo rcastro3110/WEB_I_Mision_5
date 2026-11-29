@@ -1,6 +1,6 @@
 export default function PiePagina() {
   return (
-    <footer className="grid gap-4 border-t border-tierra dark:border-ceniza px-6 py-8 md:flex md:items-center md:justify-between lg:px-12">
+    <footer className="grid gap-4 border-t border-tierra dark:border-ceniza px-6 py-8 md:flex md:items-center md:justify-between lg:px-12 dark:border-ceniza">
       <span className="font-display text-xl font-bold">Bucle</span>
 
       <ul className="flex gap-6">

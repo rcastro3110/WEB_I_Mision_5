@@ -1,5 +1,3 @@
-import Boton from './Boton.jsx'
-
 const ORBITAS = [
   { aro: 'size-38 motion-safe:animate-orbita-lenta', planeta: '-mt-3 size-6 bg-verde' },
   {
@@ -25,12 +23,15 @@ export default function Portada() {
           Explora un sistema solar en miniatura, descubre sus secretos y vuelve
           a empezar cuando se acabe el tiempo.
         </p>
-        <Boton href="#como-funciona" className="mt-8">
+        <a
+          href="#como-funciona"
+          className="mt-8 inline-block rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema"
+        >
           Empezar a explorar
-        </Boton>
+        </a>
       </div>
 
-      <div className="relative mx-auto mt-8 flex size-72 scale-90 items-center justify-center motion-safe:animate-aparecer sm:scale-100 lg:mt-0">
+      <div className="relative mx-auto mt-8 flex size-72 items-center justify-center motion-safe:animate-aparecer">
         <div className="size-10 rounded-full bg-brasa-oscuro"></div>
 
         <div className="absolute flex size-22 items-start justify-center rounded-full border border-tierra motion-safe:animate-orbita-media dark:border-ceniza">

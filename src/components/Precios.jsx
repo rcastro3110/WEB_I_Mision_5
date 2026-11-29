@@ -1,3 +1,5 @@
+import Boton from './Boton.jsx'
+
 const PLANES = [
   {
     nombre: 'Outer Wilds',
@@ -9,7 +11,7 @@ const PLANES = [
     nombre: 'DLC: Echoes of the Wild',
     precio: '15 €',
     destacado: false,
-    incluye: ['Nuevos planetas', 'Pistas nuevas', 'Requiere Bucle'],
+    incluye: ['Nuevos planetas', 'Pistas nuevas', 'Requiere Outer Wilds'],
   },
   {
     nombre: 'Outer Wilds + DLC: Echoes of the Wild',
@@ -39,9 +41,7 @@ export default function Precios() {
               ))}
             </ul>
 
-            <button className="mt-6 cursor-pointer rounded-lg bg-brasa-oscuro px-6 py-3 font-semibold text-crema hover:bg-tierra focus-visible:ring-2 focus-visible:ring-noche dark:focus-visible:ring-crema">
-              Elegir {plan.nombre}
-            </button>
+            <Boton className="mt-6">Elegir {plan.nombre}</Boton>
           </article>
         ))}
       </div>

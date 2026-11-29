@@ -1,6 +1,6 @@
 # Bucle
 
-Landing page de un juego, **Outer Wilds**: una juego para explorar un sistema solar en miniatura. Tienes 22 minutos por vuelta para descubrir pistas, y al acabar el tiempo todo se reinicia pero tu mapa se conserva. Es un producto ficticio; la página solo lo presenta.
+Landing page de un juego, **Bucle**: una juego para explorar un sistema solar en miniatura. Tienes 22 minutos por vuelta para descubrir pistas, y al acabar el tiempo todo se reinicia pero tu mapa se conserva. Es un producto ficticio; la página solo lo presenta. Inspirado en el video juego **Outer Wilds**
 
 Trabajo de la misión M5 «Pixel Perfect» (Desarrollo Web I, U-tad). Inspirada en un juego de exploración espacial.
 
